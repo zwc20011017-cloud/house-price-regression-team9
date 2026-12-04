@@ -1,0 +1,15 @@
+# Local data, generated observations, fitted models, notebook execution and environments.
+Project_Data/
+Task_A_outputs/
+Task_B_outputs/
+Task_C_outputs/
+Task_D_outputs/
+runs/
+reproduced_figures/
+*.executed.ipynb
+execution_report.json
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.venv*/

@@ -1,0 +1,29 @@
+{
+  "project_id": "ames_housing_project_final_1_0",
+  "layout_version": 1,
+  "notebook": "Project_Final_1.0.ipynb",
+  "seed": 2026,
+  "development_rows": 1168,
+  "holdout_rows": 292,
+  "validation_folds": 5,
+  "data_files": {
+    "Project_Data/data_description.txt": {
+      "sha256": "356a4670aa688afa8ba44b1365b633fbbac2dae535fe4638532630607d64070d",
+      "bytes": 13370
+    },
+    "Project_Data/train.csv": {
+      "sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+      "bytes": 460676
+    }
+  },
+  "holdout_evaluated": true,
+  "published_holdout_already_evaluated": true,
+  "distribution": "Output-free public source. Obtain input data separately; see analysis/README.md.",
+  "source_notes": {
+    "task_a": "Original data audit, baseline and subsequent feature-relationship comparisons.",
+    "task_b": "Original forward selection, fixed-input five-model comparison and robustness procedures.",
+    "task_c": "Original development error, calibration, stability and transfer diagnostics.",
+    "task_d": "Original frozen five-model final assessment; original RF grid; 292 reserved sales.",
+    "data": "Kaggle House Prices train.csv and data_description.txt must be supplied locally."
+  }
+}

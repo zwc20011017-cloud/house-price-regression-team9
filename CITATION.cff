@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the research article and the original Ames/Kaggle data sources when using this work."
+title: "House Price Regression: Information, Model Complexity, and Generalization"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Ambrose
+  - family-names: Ke
+    given-names: Jiajun
+  - family-names: Weng
+    given-names: Yushan
+repository-code: "https://github.com/zwc20011017-cloud/house-price-regression-team9"
+url: "https://zwc20011017-cloud.github.io/house-price-regression-team9/"
+version: "1.0"
+date-released: "2026-12-03"

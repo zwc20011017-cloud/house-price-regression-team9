@@ -1,0 +1,1491 @@
+{
+  "project": "Team 9 House Price Regression",
+  "scope": "Published aggregate evidence and protocol records. Raw Kaggle data, row-level target/prediction files and fitted models are not distributed. Id-only split/fold assignments are included.",
+  "original_assessment_completed": true,
+  "entries": [
+    {
+      "public_path": "evidence/task_a/baseline_coefficients.csv",
+      "source_path": "Task_A_outputs/baseline_coefficients.csv",
+      "source_sha256": "472845e2375f4d2828803b6607949383a5555fc1e8399d71192eb84ca3e62f8e",
+      "public_sha256": "472845e2375f4d2828803b6607949383a5555fc1e8399d71192eb84ca3e62f8e",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "standardized_coefficient",
+        "coefficient_original_unit",
+        "interpreted_increase",
+        "predicted_percent_change"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/baseline_cv_summary.csv",
+      "source_path": "Task_A_outputs/baseline_cv_summary.csv",
+      "source_sha256": "80171ecac99d1b38271e7145e70c52a5f804f38269b75e01cd7ae94ee65e9b02",
+      "public_sha256": "80171ecac99d1b38271e7145e70c52a5f804f38269b75e01cd7ae94ee65e9b02",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "mean_fold_log_RMSE",
+        "sd_fold_log_RMSE",
+        "mean_fold_MAE_USD",
+        "sd_fold_MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/baseline_fold_coefficients.csv",
+      "source_path": "Task_A_outputs/baseline_fold_coefficients.csv",
+      "source_sha256": "f499e159bee378b7567371a15baaecccedef00cb49095cf361e95538d62dccc6",
+      "public_sha256": "f499e159bee378b7567371a15baaecccedef00cb49095cf361e95538d62dccc6",
+      "transformation": "none",
+      "columns": [
+        "fold",
+        "feature",
+        "coefficient_original_unit"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/baseline_fold_metrics.csv",
+      "source_path": "Task_A_outputs/baseline_fold_metrics.csv",
+      "source_sha256": "c285a25507b527e5d71d381b656ac9ffbc421f5e9ee7723128b2e75ccd5adf20",
+      "public_sha256": "c285a25507b527e5d71d381b656ac9ffbc421f5e9ee7723128b2e75ccd5adf20",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/baseline_oof_metrics.csv",
+      "source_path": "Task_A_outputs/baseline_oof_metrics.csv",
+      "source_sha256": "3659ea9fe0b5b242b69b3c245bc9c29933e2c0ffac5ac20fc0edede6db2e47bb",
+      "public_sha256": "3659ea9fe0b5b242b69b3c245bc9c29933e2c0ffac5ac20fc0edede6db2e47bb",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/core_feature_summary.csv",
+      "source_path": "Task_A_outputs/core_feature_summary.csv",
+      "source_sha256": "dc71a947a8d41b29e7fcbb1f59599a5963c048ae4681db321aff350345b8118f",
+      "public_sha256": "dc71a947a8d41b29e7fcbb1f59599a5963c048ae4681db321aff350345b8118f",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "count",
+        "mean",
+        "std",
+        "min",
+        "25%",
+        "50%",
+        "75%",
+        "max",
+        "missing"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/cv_folds.csv",
+      "source_path": "Task_A_outputs/cv_folds.csv",
+      "source_sha256": "0f5fb18412a4f2bb2d76bb07c2d7a8888afc232b11d40c4dd5ec8e184e2e5f92",
+      "public_sha256": "0f5fb18412a4f2bb2d76bb07c2d7a8888afc232b11d40c4dd5ec8e184e2e5f92",
+      "transformation": "none",
+      "columns": [
+        "Id",
+        "dev_position",
+        "validation_fold"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/data_dictionary.csv",
+      "source_path": "Task_A_outputs/data_dictionary.csv",
+      "source_sha256": "56cd3d3d7c3f994cf070a5c1cdaf13616fe67518e4da4dfd863682e5d1530747",
+      "public_sha256": "56cd3d3d7c3f994cf070a5c1cdaf13616fe67518e4da4dfd863682e5d1530747",
+      "transformation": "none",
+      "columns": [
+        "variable",
+        "definition",
+        "storage_dtype"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/age_alternative_cv_comparison.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/age_alternative_cv_comparison.csv",
+      "source_sha256": "646d7091c6ab912c783a3ab9a25efe2278a0bfead766dd92aecfd8306078ccda",
+      "public_sha256": "646d7091c6ab912c783a3ab9a25efe2278a0bfead766dd92aecfd8306078ccda",
+      "transformation": "none",
+      "columns": [
+        "dimension",
+        "feature",
+        "encoding",
+        "primary_specification",
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "mean_fold_log_RMSE",
+        "sd_fold_log_RMSE",
+        "min_design_columns",
+        "max_design_columns",
+        "unseen_category_validation_values"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/age_baseline_replacement_comparison.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/age_baseline_replacement_comparison.csv",
+      "source_sha256": "2433180ad8c680900db57ce17370e7b4aebb76feb684315c12bd04dfa451d0d1",
+      "public_sha256": "2433180ad8c680900db57ce17370e7b4aebb76feb684315c12bd04dfa451d0d1",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "mean_fold_log_RMSE",
+        "sd_fold_log_RMSE",
+        "min_design_columns",
+        "max_design_columns",
+        "unseen_category_validation_values",
+        "delta_log_RMSE_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/age_baseline_replacement_fold_metrics.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/age_baseline_replacement_fold_metrics.csv",
+      "source_sha256": "a5d9da607ba0762017ce4b029547135cdb2cb8a8517271c61e8e4ade42ebe25b",
+      "public_sha256": "a5d9da607ba0762017ce4b029547135cdb2cb8a8517271c61e8e4ade42ebe25b",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "n_design_columns",
+        "unseen_category_validation_values",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/age_information_overlap.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/age_information_overlap.csv",
+      "source_sha256": "ed278e167867da789d2fc40bb4ef9c5bb4121663db907929d53685cfcc4c70bc",
+      "public_sha256": "ed278e167867da789d2fc40bb4ef9c5bb4121663db907929d53685cfcc4c70bc",
+      "transformation": "none",
+      "columns": [
+        "n_development",
+        "min_YrSold",
+        "max_YrSold",
+        "HouseAge_YearBuilt_Pearson",
+        "RemodAge_YearRemodAdd_Pearson",
+        "max_abs_HouseAge_minus_YrSold_plus_YearBuilt",
+        "HouseAge_minus_YearBuilt_OOF_log_RMSE",
+        "RemodAge_minus_YearRemodAdd_OOF_log_RMSE"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/neighborhood_M0_equivalence_check.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/neighborhood_M0_equivalence_check.csv",
+      "source_sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee",
+      "public_sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee",
+      "transformation": "none",
+      "columns": [
+        "n_matched_Ids",
+        "max_abs_prediction_difference",
+        "absolute_tolerance",
+        "Id_and_fold_match"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/neighborhood_eta_squared.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/neighborhood_eta_squared.csv",
+      "source_sha256": "f80d90a591649cff4a8f31f58cc451d42b09f1cbba82ddc0ca0b2865fa84e613",
+      "public_sha256": "f80d90a591649cff4a8f31f58cc451d42b09f1cbba82ddc0ca0b2865fa84e613",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "n_development",
+        "n_groups",
+        "eta_squared",
+        "between_group_sum_of_squares",
+        "total_sum_of_squares",
+        "interpretation"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/neighborhood_increment_cv_comparison.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/neighborhood_increment_cv_comparison.csv",
+      "source_sha256": "859f68174dcff17df9e96c39dd833dc846f1be4873e035fe205005f1ed761d74",
+      "public_sha256": "859f68174dcff17df9e96c39dd833dc846f1be4873e035fe205005f1ed761d74",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "mean_fold_log_RMSE",
+        "sd_fold_log_RMSE",
+        "min_design_columns",
+        "max_design_columns",
+        "unseen_category_validation_values",
+        "delta_log_RMSE_vs_M0",
+        "percent_log_RMSE_change_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/neighborhood_increment_fold_metrics.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/neighborhood_increment_fold_metrics.csv",
+      "source_sha256": "953a2fdef09137b278e0e11d036a9d49d2347de1e5b7affb3be7ef64b42ff388",
+      "public_sha256": "953a2fdef09137b278e0e11d036a9d49d2347de1e5b7affb3be7ef64b42ff388",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "n_design_columns",
+        "unseen_category_validation_values",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "M0_log_RMSE",
+        "M0_MAE_USD",
+        "delta_log_RMSE_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/neighborhood_log_price_groups.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/neighborhood_log_price_groups.csv",
+      "source_sha256": "5ab8fb4ce08cd88c496c8e5b51dd0f90056f9907f3b3032fd06edacefeabf86a",
+      "public_sha256": "5ab8fb4ce08cd88c496c8e5b51dd0f90056f9907f3b3032fd06edacefeabf86a",
+      "transformation": "none",
+      "columns": [
+        "Neighborhood",
+        "n",
+        "mean_log_price",
+        "median_log_price",
+        "mean_log_price_minus_grand_mean"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/single_feature_cv_comparison.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/single_feature_cv_comparison.csv",
+      "source_sha256": "943139878f218746eab21cd6a1d5b474dd10c7050754ecf92ea4d7d5dc44db1e",
+      "public_sha256": "943139878f218746eab21cd6a1d5b474dd10c7050754ecf92ea4d7d5dc44db1e",
+      "transformation": "none",
+      "columns": [
+        "dimension",
+        "feature",
+        "encoding",
+        "primary_specification",
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "mean_fold_log_RMSE",
+        "sd_fold_log_RMSE",
+        "min_design_columns",
+        "max_design_columns",
+        "unseen_category_validation_values"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/feature_comparisons/single_feature_fold_metrics.csv",
+      "source_path": "Task_A_outputs/feature_comparisons/single_feature_fold_metrics.csv",
+      "source_sha256": "96a25627ec7085b35e1d3c9a8987d8a620c29e01f1d1556d19271cc90b477854",
+      "public_sha256": "96a25627ec7085b35e1d3c9a8987d8a620c29e01f1d1556d19271cc90b477854",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "n_design_columns",
+        "unseen_category_validation_values",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/missingness_audit.csv",
+      "source_path": "Task_A_outputs/missingness_audit.csv",
+      "source_sha256": "0260f1aa67b7897f66b3e263073aa8562728a55b9575d972a1e0bdb9483a75f2",
+      "public_sha256": "0260f1aa67b7897f66b3e263073aa8562728a55b9575d972a1e0bdb9483a75f2",
+      "transformation": "none",
+      "columns": [
+        "variable",
+        "NA_or_blank_count",
+        "absence_code_count",
+        "unknown_or_conflicting_count",
+        "literal_None_count",
+        "NA_or_blank_percent"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/neighborhood_summary.csv",
+      "source_path": "Task_A_outputs/neighborhood_summary.csv",
+      "source_sha256": "7ede03996a206435ac2479f1ff0889f6e00c126a659e7b89722e4ffd1ce37ead",
+      "public_sha256": "7ede03996a206435ac2479f1ff0889f6e00c126a659e7b89722e4ffd1ce37ead",
+      "transformation": "none",
+      "columns": [
+        "Neighborhood",
+        "n",
+        "median_price"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/M0_prediction_equivalence.csv",
+      "source_path": "Task_A_outputs/relationships/M0_prediction_equivalence.csv",
+      "source_sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee",
+      "public_sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee",
+      "transformation": "none",
+      "columns": [
+        "n_matched_Ids",
+        "max_abs_prediction_difference",
+        "absolute_tolerance",
+        "Id_and_fold_match"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/all_diagnostic_fold_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/all_diagnostic_fold_metrics.csv",
+      "source_sha256": "5cde0676c146b436516b1f987609159aca0683e63dc6b335df9fdcaa206564ed",
+      "public_sha256": "5cde0676c146b436516b1f987609159aca0683e63dc6b335df9fdcaa206564ed",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "M0_log_RMSE",
+        "M0_MAE_USD",
+        "delta_log_RMSE_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/all_diagnostic_oof_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/all_diagnostic_oof_metrics.csv",
+      "source_sha256": "3e1804c78a12fafb2e3754e809d90c171153e641362e4a250220ac47b50c40c6",
+      "public_sha256": "3e1804c78a12fafb2e3754e809d90c171153e641362e4a250220ac47b50c40c6",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "n_design_columns",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "delta_log_RMSE_vs_M0",
+        "percent_log_RMSE_change_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/candidate_marginal_partial_correlations.csv",
+      "source_path": "Task_A_outputs/relationships/candidate_marginal_partial_correlations.csv",
+      "source_sha256": "9c33216a46ea344d699e2688c98564f26cd293edcaf6dbbe03632c5ed1987aa3",
+      "public_sha256": "9c33216a46ea344d699e2688c98564f26cd293edcaf6dbbe03632c5ed1987aa3",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "marginal_Pearson",
+        "marginal_Spearman",
+        "partial_Pearson_given_core",
+        "controls",
+        "n_development"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/categorical_OOF_residual_summary.csv",
+      "source_path": "Task_A_outputs/relationships/categorical_OOF_residual_summary.csv",
+      "source_sha256": "8669cbbba427e40d50e3fafca21edff8fa4d8bbac8602d38a1a9ede91f936fbb",
+      "public_sha256": "8669cbbba427e40d50e3fafca21edff8fa4d8bbac8602d38a1a9ede91f936fbb",
+      "transformation": "none",
+      "columns": [
+        "variable",
+        "group",
+        "n",
+        "mean_OOF_residual_log",
+        "median_OOF_residual_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/core_ablation_fold_deltas.csv",
+      "source_path": "Task_A_outputs/relationships/core_ablation_fold_deltas.csv",
+      "source_sha256": "2a7a7e2165f8f72121915cfd824e9ae0ac01b49ffa1b31bd80571b76a6a76ae9",
+      "public_sha256": "2a7a7e2165f8f72121915cfd824e9ae0ac01b49ffa1b31bd80571b76a6a76ae9",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/core_ablation_fold_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/core_ablation_fold_metrics.csv",
+      "source_sha256": "e280ee67290182e6bc65bec23a1190414e7b8fa96d471f488347060cb8167d69",
+      "public_sha256": "e280ee67290182e6bc65bec23a1190414e7b8fa96d471f488347060cb8167d69",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "M0_log_RMSE",
+        "M0_MAE_USD",
+        "delta_log_RMSE_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/core_ablation_oof_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/core_ablation_oof_metrics.csv",
+      "source_sha256": "0e51f6e456e24258f722c3572d5e6d59da53b93d1972f2dfbc4e25603df2a3f8",
+      "public_sha256": "0e51f6e456e24258f722c3572d5e6d59da53b93d1972f2dfbc4e25603df2a3f8",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "n_design_columns",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "delta_log_RMSE_vs_M0",
+        "percent_log_RMSE_change_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/core_partial_correlations_vif.csv",
+      "source_path": "Task_A_outputs/relationships/core_partial_correlations_vif.csv",
+      "source_sha256": "57b753f910b1eedb657b40d27a5ae8c4b8addfb9c8d076380fd7484d1a7fefcd",
+      "public_sha256": "57b753f910b1eedb657b40d27a5ae8c4b8addfb9c8d076380fd7484d1a7fefcd",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "Pearson_with_log_price",
+        "Spearman_with_log_price",
+        "partial_Pearson",
+        "VIF",
+        "controls",
+        "n_development"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/interaction_fold_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/interaction_fold_metrics.csv",
+      "source_sha256": "906bcfcc8c079e764b226493038f74af4d146282d91e102d49c5d2d01c1bb499",
+      "public_sha256": "906bcfcc8c079e764b226493038f74af4d146282d91e102d49c5d2d01c1bb499",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "n_train",
+        "n_validation",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "M0_log_RMSE",
+        "M0_MAE_USD",
+        "delta_log_RMSE_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/interaction_oof_metrics.csv",
+      "source_path": "Task_A_outputs/relationships/interaction_oof_metrics.csv",
+      "source_sha256": "6a91884496eed1b24b86e2b4b93f6aae1f4376843a09f55c8a7b27fc516e5a88",
+      "public_sha256": "6a91884496eed1b24b86e2b4b93f6aae1f4376843a09f55c8a7b27fc516e5a88",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "n_design_columns",
+        "log_RMSE",
+        "MAE_USD",
+        "R2_log",
+        "log_MAE",
+        "delta_log_RMSE_vs_M0",
+        "percent_log_RMSE_change_vs_M0",
+        "delta_MAE_USD_vs_M0"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/numeric_pearson_matrix.csv",
+      "source_path": "Task_A_outputs/relationships/numeric_pearson_matrix.csv",
+      "source_sha256": "7d1069ca8d46d7ffd1cbc6b69c84094198109f7f812662433fe1bea69d3c93f3",
+      "public_sha256": "7d1069ca8d46d7ffd1cbc6b69c84094198109f7f812662433fe1bea69d3c93f3",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "log_SalePrice",
+        "GrLivArea",
+        "OverallQual",
+        "HouseAge",
+        "OverallCond",
+        "GarageCars",
+        "GarageArea",
+        "TotalBsmtSF",
+        "FullBath",
+        "LotArea",
+        "YearBuilt",
+        "YearRemodAdd"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/numeric_spearman_matrix.csv",
+      "source_path": "Task_A_outputs/relationships/numeric_spearman_matrix.csv",
+      "source_sha256": "82c74b758d0fb15314af8b98d6438c68fbeaff3377bdee5eca188dd454070b01",
+      "public_sha256": "82c74b758d0fb15314af8b98d6438c68fbeaff3377bdee5eca188dd454070b01",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "log_SalePrice",
+        "GrLivArea",
+        "OverallQual",
+        "HouseAge",
+        "OverallCond",
+        "GarageCars",
+        "GarageArea",
+        "TotalBsmtSF",
+        "FullBath",
+        "LotArea",
+        "YearBuilt",
+        "YearRemodAdd"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/relationships/numeric_target_correlations.csv",
+      "source_path": "Task_A_outputs/relationships/numeric_target_correlations.csv",
+      "source_sha256": "1f99dbc26e570d73489c8e7a3fd9d52a3da7e312d6118cd02b8f3bac7669c222",
+      "public_sha256": "1f99dbc26e570d73489c8e7a3fd9d52a3da7e312d6118cd02b8f3bac7669c222",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "Pearson_with_log_price",
+        "Spearman_with_log_price",
+        "n_development"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/split_manifest.csv",
+      "source_path": "Task_A_outputs/split_manifest.csv",
+      "source_sha256": "7b201eaa4b51d955531cea20040f4e7d7fcd4fd4f65dde70f68cbf3d30fabda9",
+      "public_sha256": "7b201eaa4b51d955531cea20040f4e7d7fcd4fd4f65dde70f68cbf3d30fabda9",
+      "transformation": "none",
+      "columns": [
+        "Id",
+        "subset",
+        "dev_position",
+        "validation_fold"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/model_size_results.csv",
+      "source_path": "Task_B_outputs/Model_Size_Results.csv",
+      "source_sha256": "33efaf45ca8e508ba8d44c6f28b9c7460d5b536d0692c1291943d3c34baa2643",
+      "public_sha256": "33efaf45ca8e508ba8d44c6f28b9c7460d5b536d0692c1291943d3c34baa2643",
+      "transformation": "none",
+      "columns": [
+        "total_variables",
+        "mean_fold_log_RMSE",
+        "added_variable",
+        "standard_error",
+        "selected_by_one_se"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/bootstrap_expanded_grid.csv",
+      "source_path": "Task_B_outputs/Robustness/bootstrap_expanded_grid.csv",
+      "source_sha256": "3e25a9737f13feb509c33f1c508c8b1b510d70396018bc0319cdb1cca9e6820a",
+      "public_sha256": "3e25a9737f13feb509c33f1c508c8b1b510d70396018bc0319cdb1cca9e6820a",
+      "transformation": "none",
+      "columns": [
+        "comparison",
+        "metric",
+        "difference",
+        "lower_95",
+        "upper_95",
+        "includes_zero"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/bootstrap_original_models.csv",
+      "source_path": "Task_B_outputs/Robustness/bootstrap_original_models.csv",
+      "source_sha256": "b09bf76761630194848d92776e6db04bdb46951a02d61299b9997c7dc1e0ece6",
+      "public_sha256": "b09bf76761630194848d92776e6db04bdb46951a02d61299b9997c7dc1e0ece6",
+      "transformation": "none",
+      "columns": [
+        "comparison",
+        "metric",
+        "difference",
+        "lower_95",
+        "upper_95",
+        "includes_zero"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/categorical_coefficient_variability.csv",
+      "source_path": "Task_B_outputs/Robustness/categorical_coefficient_variability.csv",
+      "source_sha256": "eeb4358f9415efd2beb4bc66cb467153f9dce83d99bdda3afefe90501e5fb7d0",
+      "public_sha256": "eeb4358f9415efd2beb4bc66cb467153f9dce83d99bdda3afefe90501e5fb7d0",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictor",
+        "level",
+        "old_reference",
+        "new_reference",
+        "folds",
+        "original_SD",
+        "rebased_SD",
+        "refit_SD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/categorical_refit_coefficients.csv",
+      "source_path": "Task_B_outputs/Robustness/categorical_refit_coefficients.csv",
+      "source_sha256": "953ac23dd2b80277ab8adb34cd8cee5801ede1cd8a9aa8f2502bc5b8e5411bb7",
+      "public_sha256": "953ac23dd2b80277ab8adb34cd8cee5801ede1cd8a9aa8f2502bc5b8e5411bb7",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "predictor",
+        "level",
+        "old_reference",
+        "new_reference",
+        "original_coefficient",
+        "rebased_coefficient",
+        "refit_coefficient"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/drop_one_ols.csv",
+      "source_path": "Task_B_outputs/Robustness/drop_one_ols.csv",
+      "source_sha256": "cfa5b5995e86af6eb4d1de9b912b1eee0bfa083420021ab9e13f1ee2b6ea4bf6",
+      "public_sha256": "cfa5b5995e86af6eb4d1de9b912b1eee0bfa083420021ab9e13f1ee2b6ea4bf6",
+      "transformation": "none",
+      "columns": [
+        "removed",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD",
+        "delta_log_RMSE",
+        "delta_MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/forest_expanded_grid_folds.csv",
+      "source_path": "Task_B_outputs/Robustness/forest_expanded_grid_folds.csv",
+      "source_sha256": "a52552c581c42c9915fe8806a5ce5b2466b02db95469d8773c67425792a5b3d3",
+      "public_sha256": "a52552c581c42c9915fe8806a5ce5b2466b02db95469d8773c67425792a5b3d3",
+      "transformation": "none",
+      "columns": [
+        "fold",
+        "randomforestregressor__max_features",
+        "randomforestregressor__min_samples_leaf",
+        "inner_log_RMSE",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/forward_candidates.csv",
+      "source_path": "Task_B_outputs/Robustness/forward_candidates.csv",
+      "source_sha256": "1678afd863d6744c311f4d636a7c224c91bafe8574e18a724c28cdd245ef5792",
+      "public_sha256": "1678afd863d6744c311f4d636a7c224c91bafe8574e18a724c28cdd245ef5792",
+      "transformation": "none",
+      "columns": [
+        "candidate"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/leave_one_neighborhood_out.csv",
+      "source_path": "Task_B_outputs/Robustness/leave_one_neighborhood_out.csv",
+      "source_sha256": "635a039407f37b47b4b21de15867a8d00bccb9c2674c63a08bf97a6cb0a1ca85",
+      "public_sha256": "635a039407f37b47b4b21de15867a8d00bccb9c2674c63a08bf97a6cb0a1ca85",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "neighborhood",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/modeling_choices.csv",
+      "source_path": "Task_B_outputs/Robustness/modeling_choices.csv",
+      "source_sha256": "00edf6ff660c81e5699347942fe04c01ca2e84a4db76f978bb7894c27ac50701",
+      "public_sha256": "00edf6ff660c81e5699347942fe04c01ca2e84a4db76f978bb7894c27ac50701",
+      "transformation": "none",
+      "columns": [
+        "target",
+        "OverallQual",
+        "n_evaluated",
+        "n_nonpositive",
+        "log_RMSE",
+        "MAE_USD",
+        "n_common_positive",
+        "log_RMSE_common_positive"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/nested_selection_folds.csv",
+      "source_path": "Task_B_outputs/Robustness/nested_selection_folds.csv",
+      "source_sha256": "f196750f6dd71a98932b9b4045587eb04e9ac9259e5424853559c441d53e9e34",
+      "public_sha256": "f196750f6dd71a98932b9b4045587eb04e9ac9259e5424853559c441d53e9e34",
+      "transformation": "none",
+      "columns": [
+        "fold",
+        "n_predictors",
+        "selected_variables",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/nested_selection_metrics.csv",
+      "source_path": "Task_B_outputs/Robustness/nested_selection_metrics.csv",
+      "source_sha256": "a1069884b37e69c1a4dc6d5f9b98bbdf092e3ddc7d3b9ea822e1f9fa80fcb940",
+      "public_sha256": "a1069884b37e69c1a4dc6d5f9b98bbdf092e3ddc7d3b9ea822e1f9fa80fcb940",
+      "transformation": "none",
+      "columns": [
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/robustness_metrics.csv",
+      "source_path": "Task_B_outputs/Robustness/robustness_metrics.csv",
+      "source_sha256": "ba40ce8a1677af80445608fbb682b61488c5089f4ba817ed3956d1db2488e72f",
+      "public_sha256": "ba40ce8a1677af80445608fbb682b61488c5089f4ba817ed3956d1db2488e72f",
+      "transformation": "none",
+      "columns": [
+        "scenario",
+        "model",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/secondary_core_ols.csv",
+      "source_path": "Task_B_outputs/Robustness/secondary_core_ols.csv",
+      "source_sha256": "5f800fbc9076d73f560be4321e05530610da84685847103a0ea52921da8a6942",
+      "public_sha256": "5f800fbc9076d73f560be4321e05530610da84685847103a0ea52921da8a6942",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictors",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/robustness/selection_frequency.csv",
+      "source_path": "Task_B_outputs/Robustness/selection_frequency.csv",
+      "source_sha256": "5b7f5f207839062f622e8cd6807043f0a623f7ff40eba001ee13dd1844250794",
+      "public_sha256": "5b7f5f207839062f622e8cd6807043f0a623f7ff40eba001ee13dd1844250794",
+      "transformation": "none",
+      "columns": [
+        "predictor",
+        "folds_selected",
+        "fraction"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/fold_coefficients_ols_ridge.csv",
+      "source_path": "Task_B_outputs/fold_coefficients_ols_ridge.csv",
+      "source_sha256": "a0c257944b27ea1951987934f262cbe86460504dda49b9726c3db8a3714736d9",
+      "public_sha256": "a0c257944b27ea1951987934f262cbe86460504dda49b9726c3db8a3714736d9",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "predictor",
+        "level",
+        "reference_category",
+        "coefficient",
+        "ridge_alpha"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/fold_metrics.csv",
+      "source_path": "Task_B_outputs/fold_metrics.csv",
+      "source_sha256": "56ee0b4ed1308f29b39041f903ea890768f1c43e66221005551dd12d32138614",
+      "public_sha256": "56ee0b4ed1308f29b39041f903ea890768f1c43e66221005551dd12d32138614",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/model_comparison.csv",
+      "source_path": "Task_B_outputs/model_comparison.csv",
+      "source_sha256": "0fb11f677c90240d5573ae037f386cf206101f33de2bb2be6753702e222339a9",
+      "public_sha256": "0fb11f677c90240d5573ae037f386cf206101f33de2bb2be6753702e222339a9",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_b/tuning.csv",
+      "source_path": "Task_B_outputs/tuning.csv",
+      "source_sha256": "c95651ac1a6489f2b2069dfea531d88de57f4fc5f40772e281e1e3917a63562e",
+      "public_sha256": "c95651ac1a6489f2b2069dfea531d88de57f4fc5f40772e281e1e3917a63562e",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "fold",
+        "inner_mean_log_RMSE",
+        "ridge__alpha",
+        "randomforestregressor__max_features",
+        "randomforestregressor__min_samples_leaf"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/actual_price_groups.csv",
+      "source_path": "Task_C_outputs/actual_price_groups.csv",
+      "source_sha256": "6a4b15814dee6f56ab66477143829090ba3dda71beb7f472b89cdc4c7a5232df",
+      "public_sha256": "6a4b15814dee6f56ab66477143829090ba3dda71beb7f472b89cdc4c7a5232df",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "price_group",
+        "n",
+        "MAE_USD",
+        "MAPE_pct",
+        "signed_relative_pct",
+        "mean_signed_residual_USD",
+        "log_RMSE"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/basement_contrasts.csv",
+      "source_path": "Task_C_outputs/basement_contrasts.csv",
+      "source_sha256": "93bf075ece9bd0b28fef9135c29bc8ff5e713056011eb463f1a2ecdd77630e13",
+      "public_sha256": "93bf075ece9bd0b28fef9135c29bc8ff5e713056011eb463f1a2ecdd77630e13",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "level",
+        "min",
+        "max"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/bootstrap_expanded_grid.csv",
+      "source_path": "Task_C_outputs/bootstrap_expanded_grid.csv",
+      "source_sha256": "dd558098c1d96acf40f52411b42a93d537429ee1af4bbf3e3f0a74b41da6b7d8",
+      "public_sha256": "dd558098c1d96acf40f52411b42a93d537429ee1af4bbf3e3f0a74b41da6b7d8",
+      "transformation": "none",
+      "columns": [
+        "comparison",
+        "metric",
+        "difference",
+        "lower_95",
+        "upper_95",
+        "includes_zero"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/bootstrap_original.csv",
+      "source_path": "Task_C_outputs/bootstrap_original.csv",
+      "source_sha256": "082d2b9c1c43fe4ddcd1e55b0ea560b09d7b170560141cd044d617e962004719",
+      "public_sha256": "082d2b9c1c43fe4ddcd1e55b0ea560b09d7b170560141cd044d617e962004719",
+      "transformation": "none",
+      "columns": [
+        "comparison",
+        "metric",
+        "difference",
+        "lower_95",
+        "upper_95",
+        "includes_zero"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/calibration_bins.csv",
+      "source_path": "Task_C_outputs/calibration_bins.csv",
+      "source_sha256": "6e666f5792078f97508051850f67a473b80abf1ab3b1628a966fb511cd5bd729",
+      "public_sha256": "6e666f5792078f97508051850f67a473b80abf1ab3b1628a966fb511cd5bd729",
+      "transformation": "none",
+      "columns": [
+        "bin",
+        "n",
+        "mean_predicted",
+        "mean_actual",
+        "MAPE_pct",
+        "model",
+        "mean_gap_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/categorical_coefficients.csv",
+      "source_path": "Task_C_outputs/categorical_coefficients.csv",
+      "source_sha256": "15c7610769fc3aa31eb303dfd0ce248cabbadf0e36c13fc3c84d3116f3e3997f",
+      "public_sha256": "15c7610769fc3aa31eb303dfd0ce248cabbadf0e36c13fc3c84d3116f3e3997f",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictor",
+        "level",
+        "new_reference",
+        "count",
+        "mean",
+        "std",
+        "min",
+        "max"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/categorical_coefficients_with_counts.csv",
+      "source_path": "Task_C_outputs/categorical_coefficients_with_counts.csv",
+      "source_sha256": "801f531bfe3e7f6889a9427d8d12b2b5c811988963968c271dce187dbfdd3fdd",
+      "public_sha256": "801f531bfe3e7f6889a9427d8d12b2b5c811988963968c271dce187dbfdd3fdd",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictor",
+        "level",
+        "new_reference",
+        "count",
+        "mean",
+        "std",
+        "min",
+        "max",
+        "n_development"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/categorical_level_counts.csv",
+      "source_path": "Task_C_outputs/categorical_level_counts.csv",
+      "source_sha256": "de65434aa10cb16f1f76368a40d72613e486cdf5cee66b3867501fe623869794",
+      "public_sha256": "de65434aa10cb16f1f76368a40d72613e486cdf5cee66b3867501fe623869794",
+      "transformation": "none",
+      "columns": [
+        "level",
+        "n_development",
+        "predictor"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/drop_one.csv",
+      "source_path": "Task_C_outputs/drop_one.csv",
+      "source_sha256": "5f13150590f26c4be2fbaa2013c71690066c8c73df16baf7ef1571146433fd33",
+      "public_sha256": "5f13150590f26c4be2fbaa2013c71690066c8c73df16baf7ef1571146433fd33",
+      "transformation": "none",
+      "columns": [
+        "removed",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD",
+        "delta_log_RMSE",
+        "delta_MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/fold_consistency.csv",
+      "source_path": "Task_C_outputs/fold_consistency.csv",
+      "source_sha256": "07524b64cce26324936dfd48c23717b49205ba3e9a7be151c34c690743ee4638",
+      "public_sha256": "07524b64cce26324936dfd48c23717b49205ba3e9a7be151c34c690743ee4638",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "mean_log_RMSE",
+        "SD_log_RMSE",
+        "mean_MAE",
+        "SD_MAE"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/forest_expanded_grid.csv",
+      "source_path": "Task_C_outputs/forest_expanded_grid.csv",
+      "source_sha256": "b95c0763242759cfbfa5c4d1c27efdc2e952f58c8fda5301ca2af4df00ecd554",
+      "public_sha256": "b95c0763242759cfbfa5c4d1c27efdc2e952f58c8fda5301ca2af4df00ecd554",
+      "transformation": "none",
+      "columns": [
+        "fold",
+        "randomforestregressor__max_features",
+        "randomforestregressor__min_samples_leaf",
+        "inner_log_RMSE",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/lono_by_neighborhood.csv",
+      "source_path": "Task_C_outputs/lono_by_neighborhood.csv",
+      "source_sha256": "8f676d6eeadceb9341626ba59b3e85a72c04401e15484fcd400544a383b2677b",
+      "public_sha256": "8f676d6eeadceb9341626ba59b3e85a72c04401e15484fcd400544a383b2677b",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "neighborhood",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/lono_pooled.csv",
+      "source_path": "Task_C_outputs/lono_pooled.csv",
+      "source_sha256": "9fbca761293dbb2f7fb61d4f50d5d3a40fcfdf9968c1c90e121b9929c8ddea6f",
+      "public_sha256": "9fbca761293dbb2f7fb61d4f50d5d3a40fcfdf9968c1c90e121b9929c8ddea6f",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "neighborhood",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/modeling_choices.csv",
+      "source_path": "Task_C_outputs/modeling_choices.csv",
+      "source_sha256": "e7c58eefc902b78ae4ed89b83022eadb592e89e58c4030a97e98e2521dc30da4",
+      "public_sha256": "e7c58eefc902b78ae4ed89b83022eadb592e89e58c4030a97e98e2521dc30da4",
+      "transformation": "none",
+      "columns": [
+        "target",
+        "OverallQual",
+        "n_evaluated",
+        "n_nonpositive",
+        "log_RMSE",
+        "MAE_USD",
+        "n_common_positive",
+        "log_RMSE_common_positive"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/neighborhood_oof_errors.csv",
+      "source_path": "Task_C_outputs/neighborhood_oof_errors.csv",
+      "source_sha256": "52a42a889de1247dd2f1e5c5450ad4645d80f9bfb4d573cdc31f9e505adb3bbd",
+      "public_sha256": "52a42a889de1247dd2f1e5c5450ad4645d80f9bfb4d573cdc31f9e505adb3bbd",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "Neighborhood",
+        "n",
+        "MAE_USD",
+        "log_RMSE",
+        "MAPE_pct",
+        "mean_residual_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/nested_folds.csv",
+      "source_path": "Task_C_outputs/nested_folds.csv",
+      "source_sha256": "0f3ec64e3c29e9e78c0a8ea1fb7fd1baa4b8fde82b00a54cbd1cc9c472d5d782",
+      "public_sha256": "0f3ec64e3c29e9e78c0a8ea1fb7fd1baa4b8fde82b00a54cbd1cc9c472d5d782",
+      "transformation": "none",
+      "columns": [
+        "fold",
+        "n_predictors",
+        "selected_variables",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/nested_metrics.csv",
+      "source_path": "Task_C_outputs/nested_metrics.csv",
+      "source_sha256": "1d8763648679f22b95ad1cc9a3ba12759f32cd97cf7cbb8c090f8c13f441c6a9",
+      "public_sha256": "1d8763648679f22b95ad1cc9a3ba12759f32cd97cf7cbb8c090f8c13f441c6a9",
+      "transformation": "none",
+      "columns": [
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/numeric_coefficients.csv",
+      "source_path": "Task_C_outputs/numeric_coefficients.csv",
+      "source_sha256": "6210c37b027adf2a211cc9c6d3fb1fa97e2e72e066211b609bfb3b555b659b0b",
+      "public_sha256": "6210c37b027adf2a211cc9c6d3fb1fa97e2e72e066211b609bfb3b555b659b0b",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictor",
+        "count",
+        "mean",
+        "std",
+        "min",
+        "max"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/overall_metrics.csv",
+      "source_path": "Task_C_outputs/overall_metrics.csv",
+      "source_sha256": "6acd33e6f25158cb974a4f2f1c4326a38cd0b520942834e0616583490efdd82f",
+      "public_sha256": "6acd33e6f25158cb974a4f2f1c4326a38cd0b520942834e0616583490efdd82f",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "log_RMSE",
+        "MAE_USD",
+        "MAPE_pct"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/prediction_accuracy_coverage.csv",
+      "source_path": "Task_C_outputs/prediction_accuracy_coverage.csv",
+      "source_sha256": "44019648cf8adb8a4fce8cb4f9f7b478c24bf602c501d8eb23dd87421eae88ca",
+      "public_sha256": "44019648cf8adb8a4fce8cb4f9f7b478c24bf602c501d8eb23dd87421eae88ca",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "n",
+        "within_10_pct",
+        "within_20_pct"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/residual_summary.csv",
+      "source_path": "Task_C_outputs/residual_summary.csv",
+      "source_sha256": "9279e49d4d3a57bc9beb2b2b70f9da8815f6560aa89849f467c33967cc54e01d",
+      "public_sha256": "9279e49d4d3a57bc9beb2b2b70f9da8815f6560aa89849f467c33967cc54e01d",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "mean_log_residual",
+        "mean_dollar_residual",
+        "median_absolute_relative_error"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/robustness_metrics.csv",
+      "source_path": "Task_C_outputs/robustness_metrics.csv",
+      "source_sha256": "1dc3e96a6eeed2f09ac4588914bf6cd5c1bfc5acd12e6716d46a5d0a8c844707",
+      "public_sha256": "1dc3e96a6eeed2f09ac4588914bf6cd5c1bfc5acd12e6716d46a5d0a8c844707",
+      "transformation": "none",
+      "columns": [
+        "scenario",
+        "model",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/secondary_core.csv",
+      "source_path": "Task_C_outputs/secondary_core.csv",
+      "source_sha256": "6622e2c4fd9872674b4539a7ee586c9b76ba234bbf11288a7652f0bb41beec04",
+      "public_sha256": "6622e2c4fd9872674b4539a7ee586c9b76ba234bbf11288a7652f0bb41beec04",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "predictors",
+        "n_evaluated",
+        "log_RMSE",
+        "MAE_USD"
+      ]
+    },
+    {
+      "public_path": "evidence/task_c/selection_frequency.csv",
+      "source_path": "Task_C_outputs/selection_frequency.csv",
+      "source_sha256": "82acd695db3bf4a797acc30384188ae16196da0ec54c6fc343d72729f7d5fe72",
+      "public_sha256": "82acd695db3bf4a797acc30384188ae16196da0ec54c6fc343d72729f7d5fe72",
+      "transformation": "none",
+      "columns": [
+        "predictor",
+        "folds_selected",
+        "fraction"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/development_vs_holdout.csv",
+      "source_path": "Task_D_outputs/development_vs_holdout.csv",
+      "source_sha256": "ae480bee21359060c2cc2c1328188f638a330c801ab352ea3df66bf791f8c517",
+      "public_sha256": "ae480bee21359060c2cc2c1328188f638a330c801ab352ea3df66bf791f8c517",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "development_OOF_log_RMSE",
+        "development_OOF_MAE_USD",
+        "n_holdout",
+        "log_RMSE",
+        "MAE_USD",
+        "MAPE_pct",
+        "within_10pct",
+        "within_20pct",
+        "R2_log",
+        "holdout_minus_development_log_RMSE"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/final_parameters.csv",
+      "source_path": "Task_D_outputs/final_parameters.csv",
+      "source_sha256": "eca7dc7696ded09178a0946ebff1a4265a4cccafd8512a79453fb7358b03dfe4",
+      "public_sha256": "eca7dc7696ded09178a0946ebff1a4265a4cccafd8512a79453fb7358b03dfe4",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "training_rows",
+        "selected_parameters",
+        "tuning_mean_log_RMSE",
+        "parameter_configurations",
+        "fit_seconds"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/holdout_metric_intervals.csv",
+      "source_path": "Task_D_outputs/holdout_metric_intervals.csv",
+      "source_sha256": "56f4c2465e11cdef67d43a17d40fd364b501ee62fc7d7083905323bbc9081d23",
+      "public_sha256": "56f4c2465e11cdef67d43a17d40fd364b501ee62fc7d7083905323bbc9081d23",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "metric",
+        "point_estimate",
+        "ci_low",
+        "ci_high",
+        "confidence_level",
+        "bootstrap_replicates"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/holdout_metrics.csv",
+      "source_path": "Task_D_outputs/holdout_metrics.csv",
+      "source_sha256": "d10f865ba997c9a95f6d10d80ca19c5237329a418615397107b5ab0da5840ae6",
+      "public_sha256": "d10f865ba997c9a95f6d10d80ca19c5237329a418615397107b5ab0da5840ae6",
+      "transformation": "none",
+      "columns": [
+        "model",
+        "n_holdout",
+        "log_RMSE",
+        "MAE_USD",
+        "MAPE_pct",
+        "within_10pct",
+        "within_20pct",
+        "R2_log"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/holdout_pairwise_bootstrap.csv",
+      "source_path": "Task_D_outputs/holdout_pairwise_bootstrap.csv",
+      "source_sha256": "7270c895a2c9983259c716bc8edbfa7d6db1d690d189b8ef1078d333c6a1f384",
+      "public_sha256": "7270c895a2c9983259c716bc8edbfa7d6db1d690d189b8ef1078d333c6a1f384",
+      "transformation": "none",
+      "columns": [
+        "comparison_role",
+        "candidate",
+        "reference",
+        "metric",
+        "difference",
+        "ci_low",
+        "ci_high",
+        "interval_contains_zero",
+        "confidence_level",
+        "bootstrap_replicates"
+      ]
+    },
+    {
+      "public_path": "evidence/task_d/holdout_unseen_categories.csv",
+      "source_path": "Task_D_outputs/holdout_unseen_categories.csv",
+      "source_sha256": "438d6f2338d394b409ce1d2b79f0659e50657697dae83b16265807d43a405856",
+      "public_sha256": "438d6f2338d394b409ce1d2b79f0659e50657697dae83b16265807d43a405856",
+      "transformation": "none",
+      "columns": [
+        "feature",
+        "unseen_category",
+        "holdout_rows"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/data_quality_issue_counts.csv",
+      "source_path": "Task_A_outputs/data_quality_flags.csv",
+      "source_sha256": "6b1c18db66ef96f5e1079020cd55cb956af8ad8b31dfb68b24cb3e99a2b0179c",
+      "public_sha256": "e11a0b310289d5a398e1659c66da33300a9aa02e572ea35406d317faae7697a2",
+      "transformation": "Counts by field and issue; original Ids and measurements omitted.",
+      "columns": [
+        "field",
+        "issue",
+        "n_flagged_development_rows"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/large_home_flag_summary.csv",
+      "source_path": "Task_A_outputs/large_home_flags.csv",
+      "source_sha256": "879d0e7a2a01e6bf548c19a8c9c06dcbbccfcb8bcbcd6d794e3a8346dc23d94a",
+      "public_sha256": "440c3667b9fbf7355e4e8fe811202c93422dc125c2ef32aaa453078eb5b2d381",
+      "transformation": "Count only; no original sale Ids, prices or characteristics.",
+      "columns": [
+        "n_development",
+        "above_ground_area_threshold_sqft",
+        "n_above_threshold",
+        "retained_in_primary_analysis"
+      ]
+    },
+    {
+      "public_path": "evidence/task_a/analysis_protocol.json",
+      "source_path": "Task_A_outputs/analysis_protocol.json",
+      "source_sha256": "722e34bf559ec7007d91e8956d00020cd7b0630ab468c6ff3594646b8a0d282c",
+      "public_sha256": "722e34bf559ec7007d91e8956d00020cd7b0630ab468c6ff3594646b8a0d282c",
+      "transformation": "JSON reformatted; data fields unchanged."
+    },
+    {
+      "public_path": "evidence/task_a/runtime_versions.json",
+      "source_path": "Task_A_outputs/runtime_versions.json",
+      "source_sha256": "108132b877a7c9dccff2f52e4920ba3d2c133cd6d040512223cafc3f3c63d03e",
+      "public_sha256": "108132b877a7c9dccff2f52e4920ba3d2c133cd6d040512223cafc3f3c63d03e",
+      "transformation": "JSON reformatted; data fields unchanged."
+    },
+    {
+      "public_path": "evidence/task_b/analysis_protocol.json",
+      "source_path": "Task_B_outputs/analysis_protocol.json",
+      "source_sha256": "0c3d90f1be16cbec08bb823121044d8a9b52af35597678110f72155a5ce6e4a1",
+      "public_sha256": "0c3d90f1be16cbec08bb823121044d8a9b52af35597678110f72155a5ce6e4a1",
+      "transformation": "JSON reformatted; data fields unchanged."
+    },
+    {
+      "public_path": "evidence/task_d/frozen_protocol.json",
+      "source_path": "Task_D_outputs/frozen_protocol.json",
+      "source_sha256": "3980731c871b447a363f162e667817ad7d580430a2a4b9812266593f7bb79eec",
+      "public_sha256": "632d7a1422620a6ef64f8d7bf5d38a5f32c61e80ef665ed9c0bafa4b875001a2",
+      "transformation": "Omitted conversational authorization note; frozen specification and its hash unchanged."
+    },
+    {
+      "public_path": "evidence/task_d/final_fit_metadata.json",
+      "source_path": "Task_D_outputs/final_fit_metadata.json",
+      "source_sha256": "8969bd5d0bc032264f69eebaaeeb3d67fba9d8dee31c9a38a206e22da97ace60",
+      "public_sha256": "8969bd5d0bc032264f69eebaaeeb3d67fba9d8dee31c9a38a206e22da97ace60",
+      "transformation": "JSON reformatted; data fields unchanged."
+    },
+    {
+      "public_path": "evidence/task_d/evaluation_status.json",
+      "source_path": "Task_D_outputs/evaluation_status.json",
+      "source_sha256": "ac149e4520c45cfcbff47c604bed0b7ea5130cf59a7df82b399c26fa3b739dc2",
+      "public_sha256": "ac149e4520c45cfcbff47c604bed0b7ea5130cf59a7df82b399c26fa3b739dc2",
+      "transformation": "JSON reformatted; data fields unchanged."
+    },
+    {
+      "public_path": "evidence/task_d/independent_validation.json",
+      "source_path": "Task_D_outputs/independent_validation.json",
+      "source_sha256": "3747ffecb749de787e43c6513d517e22264ac18080034ac57ba1d55968e9fe03",
+      "public_sha256": "c66daf37d9a20bafcf79a95fffe42c151513f19d5a833495823c81324aa7e9d0",
+      "transformation": "Replaced local absolute source directory with generic description."
+    }
+  ],
+  "omitted_csv_files": [
+    {
+      "source": "Task_A_outputs/baseline_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/data_quality_flags.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/development_raw.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/age_baseline_replacement_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/dimension_report_text.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/neighborhood_increment_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/neighborhood_increment_unseen_categories.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/single_feature_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/feature_comparisons/single_feature_unseen_categories.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/large_home_flags.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/all_diagnostic_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/categorical_OOF_residual_rows.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/core_ablation_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/core_added_variable_residuals.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/interaction_oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_A_outputs/relationships/relationship_report_text.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_B_outputs/Robustness/forest_expanded_grid_oof.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_B_outputs/oof_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_C_outputs/development_metadata.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_D_outputs/holdout_predictions.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    },
+    {
+      "source": "Task_D_outputs/holdout_predictions_blind.csv",
+      "reason": "Row-level observation/target output, or redundant narrative export; regenerated locally."
+    }
+  ],
+  "interpretation": "Hashes document provenance/integrity, not independent re-estimation from the underlying observations."
+}
