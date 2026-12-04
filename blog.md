@@ -6,6 +6,8 @@ We found clearer evidence for adding housing information than for changing the m
 
 Analysis snapshot: December 3, 2026
 
+[Open the interactive dashboard](https://ames-housing-team09.streamlit.app/)
+
 ## The question and the data
 
 A house-price model can improve because it receives more useful information, because its mathematical form captures relationships better, or because repeated choices have adapted it to a particular dataset. Our project separates these explanations. We ask whether additional housing attributes improve an interpretable baseline, whether regularization or nonlinear methods improve further with those inputs held fixed, and whether the gains survive prediction in an unfamiliar neighborhood.
