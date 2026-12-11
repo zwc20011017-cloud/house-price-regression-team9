@@ -63,6 +63,14 @@ None of the three tested pairwise product interactions, individually or together
 
 Evidence: [baseline metrics](evidence/task_a/baseline_oof_metrics.csv), [alternative variables](evidence/task_a/feature_comparisons/single_feature_cv_comparison.csv), [Neighborhood addition](evidence/task_a/feature_comparisons/neighborhood_increment_cv_comparison.csv), and [ablation](evidence/task_a/relationships/core_ablation_oof_metrics.csv).
 
+### Follow-up: testing all 9,139 three-predictor combinations
+
+In a follow-up analysis on December 8, Ambrose Zhang tested every three-predictor combination from a pool of 39 numerical or fixed-ordinal features. Each model used OLS on log sale price, the original five folds of the 1,168 development sales, and preprocessing fitted within each training fold. The 292 final holdout sales were not used in this comparison.
+
+Above-ground living area (GrLivArea), overall quality (OverallQual), and sale-time age (HouseAge) ranked first for both pooled out-of-fold log-RMSE (0.182213) and dollar MAE ($23,464.63). Replacing HouseAge with YearBuilt was nearly a tie at 0.182353 log-RMSE.
+
+The ranking applies to the 39 candidates and the encodings we tested. In a separate check, replacing HouseAge with Neighborhood lowered log-RMSE to 0.170008, but one-hot encoding expanded the model from 3 to 26 design columns (excluding the intercept). This follow-up supports the original model as a strong, compact baseline. It was not how the original variables were selected and does not establish the best possible three-input model.
+
 ## Selecting more housing information
 
 Task B kept the three baseline inputs mandatory and performed OLS forward selection over 77 remaining candidates. Each unused candidate was added in turn and evaluated on the shared folds; the candidate with the lowest mean validation log-RMSE was retained. Fifteen possible additions produced a path from three to eighteen predictor blocks. A category counted as one block even when it generated several indicator columns.
