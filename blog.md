@@ -252,6 +252,12 @@ The original integrated notebook defaults to validating previously supplied deve
 
 The recorded final-fit environment used Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, and scikit-learn 1.8.0. Read the [full English report](downloads/House_Price_Final_Report_EN.docx), browse the [GitHub repository](https://github.com/zwc20011017-cloud/house-price-regression-team9), or download this [article as Markdown](blog.md).
 
+## Conclusion
+
+On the same 292 held-out Ames sales, expanding OLS from three to eight inputs reduced mean absolute error from $26,566 to $20,377, about $6,189 less per sale (23%). Because the fitting method stayed the same, this is our clearest evidence that the additional housing information improved prediction in this sample. The GAM had the lowest observed error, but its paired interval against expanded OLS included zero, so the evidence for a further gain from changing the model was less clear.
+
+The leave-one-neighborhood-out analysis showed why the setting matters: the eight-input model did not retain its advantage when predicting in neighborhoods excluded from training. We would keep the simple OLS model as a benchmark and test the expanded model on a new time period or in a different market before relying on it elsewhere.
+
 ## References
 
 1. <a id="ref-1"></a>De Cock, Dean. 2011. “Ames, Iowa: Alternative to the Boston Housing Data as an End of Semester Regression Project.” *Journal of Statistics Education* 19(3). [DOI](https://doi.org/10.1080/10691898.2011.11889627).
